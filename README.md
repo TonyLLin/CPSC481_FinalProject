@@ -52,7 +52,7 @@ first of several equally good moves.
 ## Evaluation function (evaluation.py)
 
 Scored from one player's point of view as (player minus opponent):
-1. small boards won, weighted by board position (centre 4, corners 3, edges 2)
+1. small boards won, weighted by board position (center 4, corners 3, edges 2)
 2. two claimed boards in a line with the third still open
 3. two-in-a-row threats inside boards still in play
 4. danger: the player to move can win the forced board immediately (huge if that ends the game)
@@ -74,6 +74,6 @@ Each matchup: 20 games, colours alternating, first 2 plies random. Results are f
 
 Games against a human: I played 20 games against `ab3`. The agent won 11, drew 3 and lost 6
 (see `results/human_games_summary.csv`). About half of my games used no hints; in the others I
-used roughly 10-50 hints per game. No per-game log was kept for these 20 games, so only totals are
+used at least 10 hints per game. No per-game log was kept for these 20 games, so only totals are
 recorded. Hints come from the same 3-ply search as the opponent, so hint games are not a clean
 measure of strength. The GUI writes `results/human_games.csv` for any games you play yourself.

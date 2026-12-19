@@ -1,2 +1,2 @@
 opponent,games,agent_wins,draws,agent_losses,human_wins,notes
-ab3,20,11,3,6,6,"Totals only (no per-game log kept). About half of the games used 0 hints; the rest used roughly 10-50 hints each."
+ab3,20,11,3,6,6,"Totals only (no per-game log kept). About half of the games used 0 hints; the rest used at least 10 hints each."

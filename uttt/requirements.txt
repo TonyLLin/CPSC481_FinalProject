@@ -1,0 +1,2 @@
+numpy        # needed by the textbook code in aima/
+# tkinter is part of the Python standard library (on Debian/Ubuntu: sudo apt install python3-tk)

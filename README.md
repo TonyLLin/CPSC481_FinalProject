@@ -1,6 +1,9 @@
 # Ultimate Tic-Tac-Toe: heuristic alpha-beta agent, MCTS comparison and move tutor
 
-CPSC 481 project (Tony Lin). The game is Ultimate Tic-Tac-Toe: a 3x3 grid of small
+CPSC 481 project
+By: Tony Lin
+
+The game is Ultimate Tic-Tac-Toe: a 3x3 grid of small
 Tic-Tac-Toe boards. The cell you pick inside a small board decides which small board your
 opponent must play in next (if that board is already won or full, they may play anywhere).
 Winning a small board claims it; three claimed boards in a row win the game. If every board
